@@ -1,3 +1,9 @@
+# Ignore .DS_Store files on macOS
+.DS_Store
+
+# Ignore any local backups
+*.backup
+
 # Logs
 logs
 *.log
@@ -5,6 +11,28 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+
+# Claude Code/Agents (local config — shared settings and skills are committed)
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/worktrees/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+.claude/projects/
+AGENTS.local.md
+
+# Per-session scratch dir for autoagents / manual-test workflows (sourceable env
+# files, no secrets) — never commit it.
+.context/
+
+# Codex local config — per-developer, machine-absolute hook paths
+.codex/
+
+# Local-only artifacts from classifier sampling runs: derived never to be committed.
+.local-artifacts/
+
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
