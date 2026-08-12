@@ -19,3 +19,9 @@ to import rulesets:
 4. Click the New ruleset dropdown menu and select Import a ruleset.
 
 5. Upload the .github/default-ruleset.json file from your local workspace.
+
+## agents and claude skills
+
+- prefer symlinking .agents/skills in root to .claude/skills:
+
+`ln -s ../.claude/skills .agents/skills`
