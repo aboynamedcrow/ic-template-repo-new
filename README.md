@@ -1,2 +1,2 @@
-# template-repo-new
-template repository for creating repos
+# ic-template-repo-new
+aboynamedcrow's template repository for creating repos.
